@@ -1,9 +1,9 @@
 ## KNFE
-- [KNFE.Core](KNFE.Core.md)
-- [KNFE.Helper](KNFE.Helper.md)
-- [KNFE.UI](KNFE.UI.md)
-- [KNFE.CLI](KNFE.CLI.md)
-- [KNFE.Test](KNFE.Test.md)
+- [KNFE.Core](KNFE.Core)
+- [KNFE.Helper](KNFE.Helper)
+- [KNFE.UI](KNFE.UI)
+- [KNFE.CLI](KNFE.CLI)
+- [KNFE.Test](KNFE.Test)
 
 ## Formats
-- [BinHex 4.0](BinHex-4.0.md)
+- [BinHex 4.0](BinHex-4.0)
