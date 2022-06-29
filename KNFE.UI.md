@@ -7,13 +7,13 @@ KNFE.UI was created in WinForms to provide a basic UI for interacting with KNFE.
 The basic UI has a file tree and description box for file fields.
 
 To open a file, go to [File] -> [Open File], and select a file from the open file dialog.
-![Opening a file](/images/ui_openfile.gif)
+![Opening a file](images/ui_openfile.gif)
 
 To populate the description box with file-specific fields, a user can click on an object in the tree.
-![Viewing file fields](/images/ui_fields.gif)
+![Viewing file fields](images/ui_fields.gif)
 
 Files can be extracted individually, from internal folders, or from the overall format by right-clicking on the respective tree object and clicking [Extract] from the context menu.
-![Extracting a file](/images/ui_extract.gif)
+![Extracting a file](images/ui_extract.gif)
 
 To close a file, go to [File] -> [Close File]. The current file will also be closed if a new file is opened or if the application is closed.
-![Closing a file](/images/ui_closefile.gif)
+![Closing a file](images/ui_closefile.gif)
