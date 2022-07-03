@@ -6,27 +6,31 @@ A BinHex 4.0 file begins with the header ``(This file must be converted with Bin
 
 A BinHex stream is composed of the character set ``!"#$%&'()*+,-012345689@ABCDEFGHIJKLMNPQRSTUVXYZ[`abcdefhijklmpqr``, and is enclosed by colons (``:``). BinHex streams utilize a 4:3 encoding ratio, meaning every 4 encoded characters produces 3 decoded bytes. Each encoded character is mapped to a 6-bit output value (a great illustration of a table mapping these values can be found in [wnayes' macutils](#external-information)). From there, the resulting de-BinHex'd output stream is an RLE90-encoded stream, which is then decoded to the final raw format.
 
-The BinHex 4.0 format is as follows:
+The BinHex 4.0 format, after decoding, is as follows:
 ```
-typedef struct _BinHex4
-{
-    // Header
-    u_char Version;         /* Version (Set to 0x00) */
-    char FileType[4];       /* Mac FileType */
-    char Creator[4];        /* Mac FileCreator */
-    u_short FinderFlags;    /* Mac FinderFlags */
-    int DataForkLength;     /* Length of the data fork (big endian) */
-    int ResourceForkLength; /* Length of the resource fork (big endian) */
-    u_short HeaderCrc;      /* Header CRC (CRC16-CCITT) (big endian) */
+# File Type: BinHex 4.0
+# File Name(s): *.hqx
+# Endianness: Big
+# Software: Various
 
-    // Data Fork
-    u_char DataFork[DataForkLength];    /* Data fork data */
-    u_short DataForkCrc;                /* Data fork CRC (CRC16-CCITT) (big endian) */
+// Header
+uint8 {1}   - File name length
+char {X}    - File name (not null-terminated)
+uint8 {1}   - Version (seemingly always 0x00)
+char {4}    - File type (not null-terminated)
+char {4}    - File creator (see above)
+uint16 {2}  - Mac Finder flags
+uint32 {4}  - Data fork length
+uint32 {4}  - Resource fork length
+uint16 {2}  - Header CRC (CRC16-CCITT)
 
-    // Resource Fork
-    u_char ResourceFork[ResourceForkLength];    /* Resource fork data */
-    u_short ResourceForkCrc;                    /* Resource fork CRC (CRC16-CCITT) (big endian) */
-} BinHex4
+// Data fork
+byte {X}    - Data fork data
+uint16 {2}  - Data fork CRC (CRC16-CCITT)
+
+// Resource fork
+byte {X}    - Resource fork data
+uint16 {2}  - Resource fork CRC (CRC16-CCITT)
 ```
 
 Of important note: when calculating the CRC for any section of data, you must also calculate in two ``0x00`` bytes at the end, as the encoder accounts for the empty space where the CRC field itself will reside in the final file.
