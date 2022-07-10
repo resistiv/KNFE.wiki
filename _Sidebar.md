@@ -8,3 +8,4 @@
 ## Formats
 - [BinHex 4.0](BinHex-4.0)
 - [Fallout 1 DAT](Fallout-1-DAT)
+- [Uuencode](Uuencode)

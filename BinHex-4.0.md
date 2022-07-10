@@ -1,10 +1,10 @@
-BinHex originated as a transportation encoding for the TRS-80 and eventually evolved into a popular encoding for Mac users in the late '80s, thanks to version 4.0 implementing compression and storage of both the resource & data forks of a file.
+BinHex originated as a transportation encoding for the TRS-80 and eventually evolved into a popular encoding for Mac users in the late 1980s, thanks to version 4.0 implementing compression and storage of both the resource & data forks of a file.
 Version 4.0 is specifically documented and implemented as it is seemingly the most widely-adopted version; if I can find plentiful enough examples of earlier versions, they will be implemented as well.
 
 ## Format Overview
 A BinHex 4.0 file begins with the header ``(This file must be converted with BinHex 4.0)``, and is followed by a BinHex stream.
 
-A BinHex stream is composed of the character set ``!"#$%&'()*+,-012345689@ABCDEFGHIJKLMNPQRSTUVXYZ[`abcdefhijklmpqr``, and is enclosed by colons (``:``). BinHex streams utilize a 4:3 encoding ratio, meaning every 4 encoded characters produces 3 decoded bytes. Each encoded character is mapped to a 6-bit output value (a great illustration of a table mapping these values can be found in [wnayes' macutils](#external-information)). From there, the resulting de-BinHex'd output stream is an RLE90-encoded stream, which is then decoded to the final raw format.
+A BinHex stream is composed of the character set ``!"#$%&'()*+,-012345689@ABCDEFGHIJKLMNPQRSTUVXYZ[`abcdefhijklmpqr``, and is enclosed by colons (``:``). BinHex streams utilize a 4:3 encoding ratio, meaning every 4 encoded characters produces 3 decoded bytes. In other words, each encoded character stores 6 bits of data, which are then converted to 8-bit bytes. Each encoded character is mapped to a 6-bit output value (a great illustration of a table mapping these values can be found in [wnayes' macutils](#external-information)). From there, the resulting de-BinHex'd output stream is an RLE90-encoded stream, which is then decoded to the final raw format.
 
 The BinHex 4.0 format, after decoding, is as follows:
 ```
