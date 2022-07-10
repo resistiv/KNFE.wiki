@@ -13,4 +13,4 @@ type {n}    - Description
 ```
 
 ## External Information
-[Website Name: Page Name](https://resistiv.github.io/)
+* [Website Name: Page Name](https://resistiv.github.io/)

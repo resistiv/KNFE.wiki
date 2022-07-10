@@ -41,7 +41,7 @@ uint32 {4}  - Unknown #3 (varies, perhaps checksum?)
 ```
 
 ## External Information
-[GitHub: DatExplorer-II](https://web.archive.org/web/20201217084817/https://github.com/FakelsHub/DatExplorer-II/releases/tag/v1.0.0.beta)
-[No Mutants Allowed: Fallout DAT files](https://www.nma-fallout.com/threads/fallout-dat-files.160366/#post-3242249)
-[Vault-Tec Labs: DAT file format](https://falloutmods.fandom.com/wiki/DAT_file_format)
-[XeNTaX Wiki: Fallout](https://wiki.xentax.com/index.php/Fallout)
+* [GitHub: DatExplorer-II](https://web.archive.org/web/20201217084817/https://github.com/FakelsHub/DatExplorer-II/releases/tag/v1.0.0.beta)
+* [No Mutants Allowed: Fallout DAT files](https://www.nma-fallout.com/threads/fallout-dat-files.160366/#post-3242249)
+* [Vault-Tec Labs: DAT file format](https://falloutmods.fandom.com/wiki/DAT_file_format)
+* [XeNTaX Wiki: Fallout](https://wiki.xentax.com/index.php/Fallout)
