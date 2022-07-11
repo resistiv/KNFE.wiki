@@ -8,3 +8,6 @@ Due to the copyrighted nature of many of the Formats that are and will be implem
 
 ### Fallout 1 DAT
 The needed files, ``MASTER.DAT`` & ``INSTALL.DAT``, are included in the release of Fallout labeled by Redump as [Fallout (USA) (Rerelease) (19991110)](http://redump.org/disc/63721/).
+
+### Vib-Ribbon PAK
+The needed files, ``01_FILES.PAK`` & ``20_FILES.PAK``, are found in the directory ``GAME`` of the Vib-Ribbon release labeled by Redump as [Vib-Ribbon (Europe) (En,Fr,De,Es,It)](http://redump.org/disc/17774/).
