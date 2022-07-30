@@ -22,6 +22,7 @@ uint32 {4}  - File count
 ```
 
 ## External Information
+* [GitHub: VibRipper](https://github.com/resistiv/VibRipper)
 * [GitHub: VRPE++](https://github.com/resistiv/VRPEPlusPlus)
 * [GitHub: vrpt](https://github.com/yeetmydog/vrpt)
 * [ZenHax: Vib Ribbon FILES.PAK](https://zenhax.com/viewtopic.php?t=5065)
