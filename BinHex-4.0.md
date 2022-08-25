@@ -15,10 +15,10 @@ The BinHex 4.0 format, after decoding, is as follows:
 
 // Header
 uint8 {1}   - File name length
-char {X}    - File name (not null-terminated)
+char {X}    - File name
 uint8 {1}   - Version (seemingly always 0x00)
-char {4}    - File type (not null-terminated)
-char {4}    - File creator (see above)
+char {4}    - File type
+char {4}    - File creator
 uint16 {2}  - Mac Finder flags
 uint32 {4}  - Data fork length
 uint32 {4}  - Resource fork length
