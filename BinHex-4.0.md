@@ -22,15 +22,15 @@ char {4}    - File creator
 uint16 {2}  - Mac Finder flags
 uint32 {4}  - Data fork length
 uint32 {4}  - Resource fork length
-uint16 {2}  - Header CRC (CRC16-CCITT)
+uint16 {2}  - Header CRC (CRC-16/XMODEM)
 
 // Data fork
 byte {X}    - Data fork data
-uint16 {2}  - Data fork CRC (CRC16-CCITT)
+uint16 {2}  - Data fork CRC (CRC-16/XMODEM)
 
 // Resource fork
 byte {X}    - Resource fork data
-uint16 {2}  - Resource fork CRC (CRC16-CCITT)
+uint16 {2}  - Resource fork CRC (CRC-16/XMODEM)
 ```
 
 Of important note: when calculating the CRC for any section of data, you must also calculate in two ``0x00`` bytes at the end, as the encoder accounts for the empty space where the CRC field itself will reside in the final file.
